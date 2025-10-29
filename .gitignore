@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+ENV/
+
+# Env vars
+.env
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Web
+node_modules/
+
+# App data (avoid committing chat history)
+/data/*.json
+!data/.gitkeep
+
+# Logs
+*.log
+
